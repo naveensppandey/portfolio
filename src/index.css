@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+  
+  body {
+    @apply bg-[#090e17] text-slate-100 antialiased overflow-x-hidden;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  /* Custom Sleek Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #090e17;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #1e2d4a;
+    border-radius: 5px;
+    border: 2px solid #090e17;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #10b981;
+  }
+}
+
+@layer utilities {
+  /* Layered Section Background Colors for Visual Depth */
+  .bg-section-hero {
+    background-color: #090e17;
+  }
+
+  .bg-section-about {
+    background-color: #0d1422;
+  }
+
+  .bg-section-skills {
+    background-color: #111927;
+  }
+
+  .bg-section-learning {
+    background-color: #0f172a;
+  }
+
+  .bg-section-experience {
+    background-color: #0c1320;
+  }
+
+  .bg-section-projects {
+    background-color: #101726;
+  }
+
+  .bg-section-education {
+    background-color: #0d1422;
+  }
+
+  .bg-section-certifications {
+    background-color: #0b111e;
+  }
+
+  .bg-section-achievements {
+    background-color: #0f1828;
+  }
+
+  .bg-section-social {
+    background-color: #0a101b;
+  }
+
+  .bg-section-contact {
+    background-color: #090e17;
+  }
+
+  /* Elevated Surface & Glassmorphism card effect */
+  .glass-card {
+    background: rgba(22, 34, 56, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .glass-card-hover {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .glass-card-hover:hover {
+    background: rgba(28, 43, 70, 0.85);
+    border-color: rgba(16, 185, 129, 0.4);
+    box-shadow: 0 12px 32px -8px rgba(16, 185, 129, 0.18);
+    transform: translateY(-4px);
+  }
+
+  .glass-nav {
+    background: rgba(9, 14, 23, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  /* Text Gradients */
+  .gradient-text-emerald {
+    background: linear-gradient(135deg, #34d399 0%, #10b981 50%, #06b6d4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .gradient-text-accent {
+    background: linear-gradient(135deg, #38bdf8 0%, #8b5cf6 50%, #ec4899 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Grid background pattern */
+  .bg-grid-pattern {
+    background-size: 40px 40px;
+    background-image: 
+      linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  }
+}
